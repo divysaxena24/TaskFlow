@@ -19,10 +19,6 @@ The List View uses a custom vertical virtualizer that only renders the visible s
 ### Drag-and-Drop (Scratch-built)
 Built using the **Pointer Events API** for unified touch/mouse support. The system uses a "ghost and placeholder" strategy: the original card is hidden (`opacity-0`) to preserve layout, while a visual clone follows the pointer with advanced collision detection for drop targets.
 
-## ⚡ Performance Audit (Lighthouse)
-![Lighthouse Score](/C:/Users/HP/.gemini/antigravity/brain/42504f2a-14d6-403a-8128-ccb0c47bcc18/desktop_kanban_view_1774207358900.png)
-*Lighthouse Score: 90+ (Excellent performance verified with 500+ tasks).*
-
 
 ## 📝 Technical Explanation (150-250 Words)
 
